@@ -2,269 +2,3131 @@ Deployed:
  error: unknown switch `|' 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
  usage: git branch [<options>] [-r | -a] [--merged] [--no-merged] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] [-f] [--recurse-submodules] <branch-name> [<start-point>] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] [-l] [<pattern>...] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] [-r] (-d | -D) <branch-name>... 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] (-m | -M) [<old-branch>] <new-branch> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] (-c | -C) [<old-branch>] <new-branch> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] [-r | -a] [--points-at] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
     or: git branch [<options>] [-r | -a] [--format] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
   
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
  Generic options 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -v, --[no-]verbose    show hash and subject, give twice for upstream branch 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -q, --[no-]quiet      suppress informational messages 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -t, --[no-]track[=(direct|inherit)] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            set branch tracking configuration 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -u, --[no-]set-upstream-to <upstream> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            change the upstream info 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]unset-upstream unset the upstream info 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]color[=<when>] use colored output 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -r, --remotes         act on remote-tracking branches 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --contains <commit>   print only branches that contain the commit 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --no-contains <commit> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            print only branches that don't contain the commit 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]abbrev[=<n>]   use <n> digits to display object names 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
   
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
  Specific git-branch actions: 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -a, --all             list both remote-tracking and local branches 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -d, --[no-]delete     delete fully merged branch 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -D                    delete branch (even if not merged) 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -m, --[no-]move       move/rename a branch and its reflog 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -M                    move/rename a branch, even if target exists 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]omit-empty     do not output a newline after empty formatted refs 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -c, --[no-]copy       copy a branch and its reflog 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -C                    copy a branch, even if target exists 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -l, --[no-]list       list branch names 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]show-current   show current branch name 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]create-reflog  create the branch's reflog 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]edit-description 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            edit the description for the branch 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -f, --[no-]force      force creation, move/rename, deletion 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --merged <commit>     print only branches that are merged 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --no-merged <commit>  print only branches that are not merged 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]column[=<style>] 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            list branches in columns 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]sort <key>     field name to sort on 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]points-at <object> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            print only branches of the object 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      -i, --[no-]ignore-case 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            sorting and filtering are case insensitive 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]recurse-submodules 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            recurse through submodules 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
      --[no-]format <format> 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
                            format to use for the output 
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
 Deployed: 
   
 =-=-=-=-=-
 Recent:
- fatal: log for 'mar' only has 4 entries
+ commit 63c8b9448bd4d2cd0bb3d2dc954f3b5df3cfa365
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 15:41:43 2026 -0400
+
+    Update tooltip text for Include shared communities
+
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 822e6439876ecdd5686a6f48d7ddcc2214a3b3c6
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:56:05 2026 -0400
+
+    Add empty buttons.css placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit e6bdc67fab53b4862a50fa05e39a43910d29871f
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Tue Mar 31 13:34:31 2026 -0400
+
+    Add patown2.Rd and patowndata3.Rd data files from Roger
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 47c154532163c0b11883b69ce9afe144a0950e9a
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 16:31:26 2026 -0400
+
+    Add empty patown2.Rd placeholder
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 78be2e0c07ff04b65b32acc6a54e1be9214d3e0b
+Merge: 39b56c9 0d8ad1b
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:27:04 2026 -0400
+
+    Merge mar into BreatheMap
+
+commit 0d8ad1b174cc39a9555ffc17593a06a4d35de83d
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 15:17:33 2026 -0400
+
+    Update publish_site.R for Morgan's account
+
+ 2 files changed, 272 insertions(+), 76 deletions(-)
+
+commit 4b7e20e670a452a1b68d5a96c5b91f70518f9286
+Author: Morgan Davis <morgan@firemancreative.com>
+Date:   Mon Mar 30 13:22:04 2026 -0400
+
+    Text updates: shared communities label, tooltip, remove nav tab, fix IQ section title
+
+ 2 files changed, 207 insertions(+), 206 deletions(-)
