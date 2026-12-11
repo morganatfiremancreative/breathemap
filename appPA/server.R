@@ -496,10 +496,11 @@ function(input, output, session) {
                   'dim rV$TARGETdatarows',
                   paste(collapse=',', dim(rV$TARGETdatarows )),
                   ' lat lon: ', locateMe$lat, locateMe$lon))
+    bb = sf::st_bbox(rV$TARGETdatarows)
     leafletProxy("map", session) %>%
       clearGroup("selectedTractGroup") %>%
-      flyTo(lng = locateMe$lon,
-            lat = locateMe$lat, zoom=locateMe$zoom) %>%
+      flyToBounds(lng1 = bb[["xmin"]], lat1 = bb[["ymin"]],
+                  lng2 = bb[["xmax"]], lat2 = bb[["ymax"]]) %>%
       clearGroup("selectedTractGroup") %>%
       addPolygons(data=rV$TARGETdatarows, weight = 1,
                   color="Red", fillColor="darkgreen",
@@ -578,8 +579,11 @@ function(input, output, session) {
 
       #input$render
     leaflet() %>%
-      addProviderTiles("CartoDB.PositronNoLabels",
-                       options = tileOptions(minZoom = 5, maxZoom = 13)) %>%
+      addTiles(urlTemplate = "https://basemaps.cartocdn.com/rastertiles/light_nolabels/{z}/{x}/{y}.png?key=cb1_5ooh_1_6b6bc1501bbd4cbf447db000",
+               attribution = "© OpenStreetMap contributors, © CARTO",
+               options = tileOptions(minZoom = 5, maxZoom = 13)) %>%
+      addTiles(urlTemplate = "https://basemaps.cartocdn.com/rastertiles/light_only_labels/{z}/{x}/{y}.png?key=cb1_5ooh_1_6b6bc1501bbd4cbf447db000",
+               options = tileOptions(minZoom = 5, maxZoom = 13)) %>%
       setView(lng = medianLON, lat = medianLAT, zoom = 10) %>%
       addPolygons(data        = twt,
                   weight      = 1,
@@ -1051,9 +1055,8 @@ function(input, output, session) {
     thisAreaFeatureSummaryString =  try(silent = TRUE,
         {
        paste0(ifelse(thisFeature=="Lifetime earnings lost", '$', ''),
-                     signif(digits=digitsDefault,
-                                              thisAreaFeatureSummary() )
-       )
+              format(big.mark = ",", signif(digits=digitsDefault,
+                                            thisAreaFeatureSummary() ))       )
     })
     if(class(thisAreaFeatureSummaryString) ==  'try-error') {
       printpaste('thisAreaFeatureSummaryString', thisAreaFeatureSummaryString)
@@ -1378,7 +1381,7 @@ function(input, output, session) {
            label =
              paste0(ifelse(rV$featureToPlot=="Lifetime earnings lost",
                            '$', ''),
-                    signif(digits=digitsDefault, thisAreaFeatureSummary())),
+                    format(big.mark = ",", signif(digits=digitsDefault, thisAreaFeatureSummary()))),
            col='darkgreen', cex=1.5)
 
     })
@@ -1432,7 +1435,7 @@ function(input, output, session) {
                         "included tracts: ",
                        paste0(ifelse(rV$featureToPlot=="Lifetime earnings lost",
                                      '$', ''),
-                                    signif(digits=digitsDefault, thisAreaFeatureSummary()) )
+                              format(big.mark = ",", signif(digits=digitsDefault, thisAreaFeatureSummary())) )
                        #,'</strong>'
                      )  )
         )
